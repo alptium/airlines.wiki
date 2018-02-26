@@ -1,6 +1,6 @@
 # Business Case - Alptium Airlines
 
-###  Execute Summary
+##  Execute Summary
 This project is dediacted to Airlines and travels around the world. The idea is to create a "system" which will help and make easier people to book and reserve their flights, as well as to help employees to schedule flights, make some "smart" functionalities, do statistics. The goal is make customers satisfied (fast response on each requirement), but also by making different analysis to help company to improve itself.
 
 ##  Problem Statement
