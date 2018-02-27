@@ -35,6 +35,6 @@ Phases are the following:
 ### Milestones
 Start date it will be 7.3.2018. This implementation will last 6 months. It can last possibly shorter, but for now this is a the most accurate given time.
 
-## List The Riks and Issues
-
+## List The Risks and Issues
+Possible risk is that in the absence of free time, this project not satisfied the time which is wrtten. 
 
