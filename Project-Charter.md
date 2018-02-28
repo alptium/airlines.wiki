@@ -17,7 +17,7 @@ The team will make the application which will give possibility for booking/makin
 Users of this products are customers of airlines services, people who are travelling somewhere by plane. Moreover, users are also stuff, employees who are scheduling flights and making analysis of the people interested in booking.
 
 ### Roles
-This project will be done by me, but also by people who will be added by time, regarding needs. It will be team lead, who will leads the project, motivate members of a team and be responsible that tasks of the project will be ready and finished on time. Also, this project will have someone who will test and check the whole work. It will be Valentina. 
+This project will be done by Sandra Atijas, but also by people who will be added by time, regarding needs. Sandra will be Project Manager. Project needs as well a team lead, who will leads the project, motivate members of a team and be responsible that tasks of the project will be ready and finished on time. Sandra will be also a team lead. Also, this project will have someone who will test and check the whole work. Sandra will have Quality Assurance role, for testing. Valentina will be Project Advisor for this project. 
 
 ### Structure
 Project will be divided into parts and tasks. Each task will be assigned to someone with a deadline. Team lead is responsible that all task are done in time by team members. Then it comes the part for testing the application, improving and modifying (if there is a need for it).
