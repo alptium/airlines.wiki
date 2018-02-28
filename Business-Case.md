@@ -16,5 +16,7 @@ The project represents the improvement of airlines system. It can help by reduci
 
 ## Recommendation - Cost/Benefit
 
+Customer or employee dissatisfaction and loss of potential customers. Increased revenue or income, increased production or quality, and reduced cost of a airline company. Also, satisfaction of cutomers as another benefit.
+
 ## Project proposal
 This project needs 6 months to be done with all functionalities. Time can be changed, depending on all possible additional functionalities which can be added, or some which we decide that they are unnecessary.
